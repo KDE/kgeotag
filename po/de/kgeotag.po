@@ -4,20 +4,21 @@
 # SPDX-FileCopyrightText: 2021-2023 Frederik Schwarzer <schwarzer@kde.org>
 # SPDX-FileCopyrightText: 2024, 2026 Alois Spitzbart <spitz234@hotmail.com>
 # SPDX-FileCopyrightText: 2024 Tobias Leupold <tl@stonemx.de>
+# SPDX-FileCopyrightText: 2026 Ewald Müller <EMuede@netscape.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kgeotag\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2026-10-18 22:51+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-18 18:18+0100\n"
+"Last-Translator: Ewald Müller <EMuede@netscape.net>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -622,10 +623,9 @@ msgid "All images and tracks (reset)"
 msgstr "Alle Bilder und Strecken (zurücksetzen)"
 
 #: src/MainWindow.cpp:131
-#, fuzzy, kde-format
-#| msgid "Assign images to GPS data"
+#, kde-format
 msgid "Correlate images with GPS data (search matches)"
-msgstr "Bilder den GPS-Daten zuweisen"
+msgstr "Bilder mit GPS-Daten korrelieren (Suchtreffer)"
 
 #: src/MainWindow.cpp:143
 #, kde-format
@@ -643,10 +643,9 @@ msgid "Save changed images"
 msgstr "Geänderte Bilder speichern"
 
 #: src/MainWindow.cpp:160
-#, fuzzy, kde-format
-#| msgid "Save changed images"
+#, kde-format
 msgid "Save the metadata of all changed images"
-msgstr "Geänderte Bilder speichern"
+msgstr "Metadaten aller geänderten Bilder speichern"
 
 #: src/MainWindow.cpp:170
 #, kde-format
@@ -1426,11 +1425,9 @@ msgid "Could not parse the clipboard's text to valid coordinates"
 msgstr ""
 
 #: src/MainWindow.cpp:1775
-#, fuzzy, kde-format
-#| msgid "one image has already been loaded"
-#| msgid_plural "%1 images have already been loaded"
+#, kde-format
 msgid "No geodata has been loaded yet!"
-msgstr "Ein Bild wurde bereits geladen"
+msgstr "Es wurden bisher keine Geodaten geladen!"
 
 #: src/MainWindow.cpp:1798
 #, kde-format
@@ -1438,10 +1435,9 @@ msgid "Assign selection"
 msgstr ""
 
 #: src/MainWindow.cpp:1799
-#, fuzzy, kde-format
-#| msgid "Please select a folder"
+#, kde-format
 msgid "Please select one or more images"
-msgstr "Bitte wählen Sie einen Ordner aus"
+msgstr "Wählen Sie ein oder mehrere Bilder aus"
 
 #: src/MapCenterInfo.cpp:48
 #, kde-format
@@ -1534,10 +1530,9 @@ msgid "manually set"
 msgstr ""
 
 #: src/PreviewWidget.cpp:109
-#, fuzzy, kde-format
-#| msgid "<p>Position: %1, %2; Altitude: %3 m<br/>(%4)</p>"
+#, kde-format
 msgid "<p>Position: %1; Altitude: %2<br/>(%3)</p>"
-msgstr "<p>Position: %1, %2; Höhe: %3 m<br/>(%4)</p>"
+msgstr "<p>Position: %1; Höhe: %2<br/>(%3)</p>"
 
 #: src/PreviewWidget.cpp:114
 #, kde-format
@@ -1604,16 +1599,14 @@ msgid "Coordinates"
 msgstr "Koordinaten"
 
 #: src/SettingsDialog.cpp:71
-#, fuzzy, kde-format
-#| msgid "Coordinates for %1:"
+#, kde-format
 msgid "Coordinates order:"
-msgstr "Koordinaten für %1:"
+msgstr "Reihenfolge der Koordinaten:"
 
 #: src/SettingsDialog.cpp:73
-#, fuzzy, kde-format
-#| msgid "Longitude:"
+#, kde-format
 msgid "Longitude, latitude"
-msgstr "Längengrad:"
+msgstr "Längengrad, Breitengrad"
 
 #: src/SettingsDialog.cpp:74
 #, kde-format
@@ -1621,10 +1614,9 @@ msgid "Latitude, longitude"
 msgstr "Breitengrad, Längengrad"
 
 #: src/SettingsDialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Coordinates for %1:"
+#, kde-format
 msgid "Coordinates flavor:"
-msgstr "Koordinaten für %1:"
+msgstr "Koordinatenformat:"
 
 #: src/SettingsDialog.cpp:80
 #, kde-format
@@ -1683,10 +1675,9 @@ msgid "Image Assignment"
 msgstr "Bilderzuweisung"
 
 #: src/SettingsDialog.cpp:130
-#, fuzzy, kde-format
-#| msgid "Assign images to GPS data"
+#, kde-format
 msgid "Search type for \"Correlate images with GPS data (search matches)\":"
-msgstr "Bilder den GPS-Daten zuweisen"
+msgstr "Suchtyp für „Bilder mit GPS-Daten korrelieren (Suchtreffer)“:"
 
 #: src/SettingsDialog.cpp:146
 #, kde-format
@@ -1702,10 +1693,9 @@ msgid "Thumbnails and previews"
 msgstr "Vorschaubilder"
 
 #: src/SettingsDialog.cpp:163
-#, fuzzy, kde-format
-#| msgid "Thumbnail size:"
+#, kde-format
 msgid "Image list thumbnail size:"
-msgstr "Vorschaugröße:"
+msgstr "Größe der Vorschaubilder in der Bilderliste:"
 
 #: src/SettingsDialog.cpp:170 src/SettingsDialog.cpp:179
 #, kde-format
@@ -1713,10 +1703,9 @@ msgid "px"
 msgstr "px"
 
 #: src/SettingsDialog.cpp:172
-#, fuzzy, kde-format
-#| msgid "Preview size:"
+#, kde-format
 msgid "Preview image size:"
-msgstr "Vorschaugröße:"
+msgstr "Vorschaubildgröße:"
 
 #: src/SettingsDialog.cpp:183
 #, kde-format
