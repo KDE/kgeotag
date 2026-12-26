@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kgeotag\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -168,7 +168,7 @@ msgstr "Jaunās grāmatzīmes nosaukums:"
 #: src/BookmarksList.cpp:107 src/CoordinatesDialog.cpp:209
 #, kde-format
 msgid "Untitled"
-msgstr "Nenosaukta"
+msgstr "Bez nosaukuma"
 
 #: src/BookmarksList.cpp:134
 #, kde-format
@@ -792,7 +792,7 @@ msgid ""
 "<p>Opening <kbd>%1</kbd> failed. Please be sure to have read access to this "
 "file.</p>"
 msgstr ""
-"<p>Neizdevās atvērt <kbd>%1</kbd>. Lūdzu, pārliecinieties, ka Jums ir "
+"<p>Neizdevās atvērt <kbd>%1</kbd>. Lūdzu, pārliecinieties, ka jums ir "
 "lasīšanas piekļuve šai datnei.</p>"
 
 #: src/MainWindow.cpp:644
@@ -1050,7 +1050,7 @@ msgid ""
 "<p>Please check if this file is actually a supported image and if you have "
 "read access to it.</p>"
 msgstr ""
-"<p>Lūdzu, pārbaudiet, vai šī datne tiešām ir atbalstīts attēls un vai Jums "
+"<p>Lūdzu, pārbaudiet, vai šī datne tiešām ir atbalstīts attēls un vai jums "
 "ir lasīšanas piekļuve tai.</p>"
 
 #: src/MainWindow.cpp:858
@@ -1366,7 +1366,7 @@ msgid ""
 msgstr ""
 "<p>Neizdevās saglabāt izmaiņas <kbd>%1</kbd>: neizdevās izveidot dublējumu "
 "<kbd>%2</kbd>.</p><p>Lūdzu, pārbaudiet, vai šī datne vēl neeksistē, un "
-"pārliecinieties, ka Jums ir rakstīšanas piekļuve <kbd>%3</kbd>.</p>"
+"pārliecinieties, ka jums ir rakstīšanas piekļuve <kbd>%3</kbd>.</p>"
 
 #: src/MainWindow.cpp:1367
 #, kde-format
@@ -1376,7 +1376,7 @@ msgid ""
 "existing XMP sidecar file).</p>"
 msgstr ""
 "<p>Neizdevās nolasīt metadatus no <kbd>%1</kbd>.</p><p>Lūdzu, pārbaudiet, "
-"vai šī datne joprojām eksistē un vai Jums ir lasīšanas piekļuve tai (un, "
+"vai šī datne joprojām eksistē un vai jums ir lasīšanas piekļuve tai (un, "
 "iespējams, arī esošai XMP blakusdatnei).</p>"
 
 #: src/MainWindow.cpp:1435
@@ -1387,7 +1387,7 @@ msgstr "<p>Neizdevās saglabāt <kbd>%1</kbd> metadatus.</p>"
 #: src/MainWindow.cpp:1439
 #, kde-format
 msgid "<p>Please check if you have write access to <kbd>%1</kbd>!"
-msgstr "<p>Lūdzu, pārbaudiet, vai Jums ir rakstīšanas piekļuve <kbd>%1</kbd>!"
+msgstr "<p>Lūdzu, pārbaudiet, vai jums ir rakstīšanas piekļuve <kbd>%1</kbd>!"
 
 #: src/MainWindow.cpp:1442
 #, kde-format
@@ -1395,7 +1395,7 @@ msgid ""
 "<p>Please check if this file still exists and if you have write access to it!"
 "</p>"
 msgstr ""
-"<p>Lūdzu, pārbaudiet, vai šī datne joprojām eksistē un vai Jums ir "
+"<p>Lūdzu, pārbaudiet, vai šī datne joprojām eksistē un vai jums ir "
 "rakstīšanas piekļuve tai!</p>"
 
 #: src/MainWindow.cpp:1483
